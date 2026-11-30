@@ -1,3 +1,3 @@
 #!/bin/bash
-source "$(dirname "$BASH_SOURCE")"/linux-install-static.sh
-source "$(dirname "$BASH_SOURCE")"/defaults-gpl.sh
+echo "This target isn't supported as a full build target, only for building a base image."
+exit 1

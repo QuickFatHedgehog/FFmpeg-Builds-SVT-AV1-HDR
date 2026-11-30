@@ -1,3 +1,3 @@
 #!/bin/bash
-source "$(dirname "$BASH_SOURCE")"/linuxriscv64-gpl-shared.sh
-FF_CONFIGURE="--enable-nonfree $FF_CONFIGURE"
+echo "This target isn't supported as a full build target, only for building a base image."
+exit 1
