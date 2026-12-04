@@ -1,0 +1,5 @@
+# build.sh runs on the host (Git Bash/WSL on Windows) and the FFmpeg
+# patches are bind-mounted into the build container, so both must keep
+# LF line endings regardless of the local core.autocrlf setting.
+*.sh    text eol=lf
+*.patch text eol=lf
