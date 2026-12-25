@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/juliobbv-p/svt-av1-hdr.git"
-SCRIPT_COMMIT="b8394c35247922e5f470157d3d28664923c49d30"
+SCRIPT_COMMIT="08d04e8d692eacee60980b2112764258a33cd523"
 
 ffbuild_enabled() {
     [[ $TARGET == win32 ]] && return -1
